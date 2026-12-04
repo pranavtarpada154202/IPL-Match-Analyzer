@@ -1,0 +1,51 @@
+========== IPL MATCH ANALYZER REPORT ==========
+
+===== DATASET INFORMATION =====
+Total matches: 1095
+Total columns: 20
+Seasons covered: 2007/08, 2009, 2009/10, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020/21, 2021, 2022, 2023, 2024
+
+Dataset columns:
+id, season, city, date, match_type, player_of_match, venue, team1, team2, toss_winner, toss_decision, winner, result, result_margin, target_runs, target_overs, super_over, method, umpire1, umpire2
+
+===== TEAM PERFORMANCE =====
+Team | Played | Won | Win %
+Chennai Super Kings | 237 | 138 | 58.23%
+Deccan Chargers | 75 | 29 | 38.67%
+Delhi Capitals | 91 | 48 | 52.75%
+Delhi Daredevils | 159 | 67 | 42.14%
+Gujarat Lions | 30 | 13 | 43.33%
+Gujarat Titans | 45 | 28 | 62.22%
+Kings XI Punjab | 190 | 88 | 46.32%
+Kochi Tuskers Kerala | 14 | 6 | 42.86%
+Kolkata Knight Riders | 251 | 131 | 52.19%
+Lucknow Super Giants | 43 | 24 | 55.81%
+Mumbai Indians | 261 | 144 | 55.17%
+Pune Warriors | 45 | 12 | 26.67%
+Punjab Kings | 56 | 24 | 42.86%
+Rajasthan Royals | 219 | 112 | 51.14%
+Rising Pune Supergiant | 16 | 10 | 62.50%
+Rising Pune Supergiants | 14 | 5 | 35.71%
+Royal Challengers Bangalore | 237 | 116 | 48.95%
+Royal Challengers Bengaluru | 15 | 7 | 46.67%
+Sunrisers Hyderabad | 182 | 88 | 48.35%
+
+===== TOSS ANALYSIS =====
+Matches with a winner: 1090
+Toss winner won: 554
+Toss winner lost: 536
+Toss win percentage: 50.83%
+
+===== TOP 10 PLAYER OF THE MATCH WINNERS =====
+AB de Villiers: 25
+CH Gayle: 22
+RG Sharma: 19
+V Kohli: 18
+DA Warner: 18
+MS Dhoni: 17
+YK Pathan: 16
+RA Jadeja: 16
+SR Watson: 16
+AD Russell: 15
+
+========== END OF REPORT ==========
